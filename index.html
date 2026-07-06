@@ -1,0 +1,1595 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MINDFUL WORKPLACE | Corporate Wellness & Executive Mindfulness Solutions India</title>
+    <meta name="description" content="India's leading evidence-based B2B corporate wellness consulting firm. We deliver measurable ROI through executive mindfulness, stress management, and desk yoga solutions across Mumbai, Bengaluru, Pune, and Delhi NCR.">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.mindfulworkplace.in/">
+    <meta property="og:title" content="MINDFUL WORKPLACE | Corporate Wellness Consulting">
+    <meta property="og:description" content="Transforming corporate performance through data-driven employee wellbeing programs. Trusted by Fortune 500 enterprises in India.">
+    <meta property="og:image" content="https://www.mindfulworkplace.in/assets/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="MINDFUL WORKPLACE | Corporate Wellness Consulting">
+    <meta property="twitter:description" content="Data-driven executive mindfulness and workspace stress management solutions for Indian enterprises.">
+
+    <!-- Preload Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- JSON-LD Structured Data Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.mindfulworkplace.in/#organization",
+          "name": "MINDFUL WORKPLACE",
+          "url": "https://www.mindfulworkplace.in",
+          "logo": "https://www.mindfulworkplace.in/assets/logo.png",
+          "sameAs": [
+            "https://www.linkedin.com/company/mindfulworkplace",
+            "https://www.youtube.com/mindfulworkplace"
+          ]
+        },
+        {
+          "@type": "LocalBusiness",
+          "name": "MINDFUL WORKPLACE Head Office",
+          "telephone": "+91-22-5557-8930",
+          "email": "corporate@mindfulworkplace.in",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Level 8, Vibgyor Towers, G Block, Bandra Kurla Complex",
+            "addressLocality": "Mumbai",
+            "addressRegion": "Maharashtra",
+            "postalCode": "400051",
+            "addressCountry": "IN"
+          },
+          "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "09:00",
+            "closes": "18:00"
+          }
+        }
+      ]
+    }
+    </script>
+
+    <style>
+        /* CSS VARIABLES & DESIGN SYSTEM */
+        :root {
+            --primary: #1B2A4A;
+            --secondary: #008B8B;
+            --bg-white: #FFFFFF;
+            --bg-light: #F7F9FC;
+            --text-primary: #1F2937;
+            --text-secondary: #6B7280;
+            --success: #28A745;
+            --border: #E5E7EB;
+            --hover-teal: #007A7A;
+            --font-family: 'Roboto', Arial, sans-serif;
+            --max-width: 1280px;
+            --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* RESET & BASE STYLES */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-family: var(--font-family);
+            color: var(--text-primary);
+            background-color: var(--bg-white);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-weight: 700;
+            color: var(--primary);
+            line-height: 1.25;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition-smooth);
+        }
+
+        button, input, select, textarea {
+            font-family: var(--font-family);
+        }
+
+        /* UTILITY CLASSES */
+        .container {
+            width: 100%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .section-padding {
+            padding: 120px 0;
+        }
+
+        .bg-light {
+            background-color: var(--bg-light);
+        }
+
+        .text-center {
+            text-center: center;
+            text-align: center;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 6px 16px;
+            background-color: #E6F3F3;
+            color: var(--secondary);
+            font-weight: 700;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-radius: 4px;
+            margin-bottom: 16px;
+        }
+
+        .section-title {
+            font-size: 36px;
+            margin-bottom: 16px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .section-subtitle {
+            font-size: 18px;
+            color: var(--text-secondary);
+            max-width: 700px;
+            margin: 0 auto 60px auto;
+        }
+
+        /* BUTTONS */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px 28px;
+            font-weight: 700;
+            font-size: 15px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+            border: none;
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: var(--bg-white);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--secondary);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 139, 139, 0.2);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+
+        .btn-secondary:hover {
+            background-color: rgba(27, 42, 74, 0.05);
+            transform: translateY(-2px);
+        }
+
+        /* STICKY HEADER */
+        .header {
+            position: sticky;
+            top: 0;
+            background-color: rgba(254, 254, 254, 0.98);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            z-index: 1000;
+            height: 80px;
+            display: flex;
+            align-items: center;
+        }
+
+        .header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            font-weight: 700;
+            font-size: 20px;
+            color: var(--primary);
+            letter-spacing: 1px;
+        }
+
+        .logo svg {
+            margin-right: 10px;
+            fill: var(--secondary);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 32px;
+        }
+
+        .nav-links a {
+            font-weight: 500;
+            font-size: 15px;
+            color: var(--text-primary);
+            position: relative;
+            padding: 8px 0;
+        }
+
+        .nav-links a:hover, .nav-links a.active {
+            color: var(--secondary);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--secondary);
+            transition: var(--transition-smooth);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(247, 249, 2FC, 0.95)), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="%23F7F9FC"/><circle cx="50" cy="50" r="40" stroke="%23E5E7EB" stroke-width="0.5" fill="none"/></svg>');
+            padding: 140px 0 100px 0;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero-content h1 {
+            font-size: 52px;
+            line-height: 1.15;
+            margin-bottom: 24px;
+        }
+
+        .hero-content p {
+            font-size: 18px;
+            color: var(--text-secondary);
+            margin-bottom: 36px;
+            max-width: 640px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 48px;
+        }
+
+        .hero-stats-strip {
+            display: flex;
+            gap: 40px;
+            border-top: 1px solid var(--border);
+            padding-top: 32px;
+        }
+
+        .hero-stat-item h3 {
+            font-size: 24px;
+            color: var(--primary);
+        }
+
+        .hero-stat-item p {
+            font-size: 14px;
+            color: var(--text-secondary);
+            margin-bottom: 0;
+        }
+
+        /* DASHBOARD INSPIRED WRAPPER FOR HERO GRAPHIC */
+        .hero-graphic {
+            background: var(--bg-white);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 32px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.04);
+            position: relative;
+        }
+
+        .mock-ui-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 24px;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 16px;
+        }
+
+        .mock-ui-dots {
+            display: flex;
+            gap: 6px;
+        }
+
+        .mock-ui-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background-color: var(--border);
+        }
+
+        .mock-ui-dot:nth-child(1) { background-color: #FF5F56; }
+        .mock-ui-dot:nth-child(2) { background-color: #FFBD2E; }
+        .mock-ui-dot:nth-child(3) { background-color: #27C93F; }
+
+        .mock-chart-bar {
+            height: 160px;
+            display: flex;
+            align-items: flex-end;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 24px;
+        }
+
+        .mock-bar {
+            width: 36px;
+            background-color: var(--border);
+            border-radius: 4px 4px 0 0;
+            transition: var(--transition-smooth);
+            position: relative;
+        }
+
+        .mock-bar.active {
+            background-color: var(--secondary);
+        }
+
+        .mock-bar::after {
+            content: attr(data-label);
+            position: absolute;
+            bottom: -24px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 11px;
+            color: var(--text-secondary);
+            white-space: nowrap;
+        }
+
+        /* CLIENT LOGO STRIP */
+        .client-strip {
+            padding: 40px 0;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            background-color: var(--bg-white);
+        }
+
+        .logo-scroller {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 32px;
+            opacity: 0.7;
+        }
+
+        .logo-item {
+            font-weight: 700;
+            font-size: 18px;
+            color: #9CA3AF;
+            letter-spacing: 2px;
+        }
+
+        /* CORPORATE BENEFITS GRID */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+        }
+
+        .benefit-card {
+            background-color: var(--bg-white);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 40px;
+            transition: var(--transition-smooth);
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px rgba(27, 42, 74, 0.06);
+            border-color: var(--secondary);
+        }
+
+        .card-icon {
+            width: 48px;
+            height: 48px;
+            background-color: #F0Fdfa;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+            color: var(--secondary);
+        }
+
+        .benefit-card h3 {
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+
+        .benefit-card p {
+            font-size: 15px;
+            color: var(--text-secondary);
+            margin-bottom: 20px;
+        }
+
+        .benefit-stat {
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--success);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            border-top: 1px solid var(--border);
+            padding-top: 16px;
+        }
+
+        /* ROI DASHBOARD SECTION */
+        .roi-dashboard {
+            background-color: var(--primary);
+            color: var(--bg-white);
+            padding: 100px 0;
+        }
+
+        .roi-dashboard h2 {
+            color: var(--bg-white);
+        }
+
+        .roi-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 24px;
+            text-align: center;
+        }
+
+        .roi-card {
+            background-color: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            padding: 40px 24px;
+        }
+
+        .roi-number {
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--secondary);
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .roi-label {
+            font-size: 14px;
+            color: #9CA3AF;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* SERVICES SECTION */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 32px;
+        }
+
+        .service-card {
+            background-color: var(--bg-white);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 40px;
+            display: flex;
+            gap: 24px;
+            transition: var(--transition-smooth);
+        }
+
+        .service-card:hover {
+            border-color: var(--secondary);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.02);
+        }
+
+        .service-content h3 {
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .service-content p {
+            color: var(--text-secondary);
+            font-size: 15px;
+            margin-bottom: 16px;
+        }
+
+        .service-tags {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .service-tag {
+            font-size: 12px;
+            background-color: var(--bg-light);
+            padding: 4px 12px;
+            border-radius: 4px;
+            color: var(--text-primary);
+            font-weight: 500;
+        }
+
+        /* TIMELINE (HOW IT WORKS) */
+        .timeline {
+            position: relative;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            width: 2px;
+            background-color: var(--border);
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 60px;
+            width: 50%;
+            padding-right: 40px;
+            box-sizing: border-box;
+        }
+
+        .timeline-item:nth-child(even) {
+            left: 50%;
+            padding-right: 0;
+            padding-left: 40px;
+        }
+
+        .timeline-badge {
+            position: absolute;
+            top: 0;
+            right: -20px;
+            width: 40px;
+            height: 40px;
+            background-color: var(--secondary);
+            color: var(--bg-white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            z-index: 10;
+        }
+
+        .timeline-item:nth-child(even) .timeline-badge {
+            left: -20px;
+        }
+
+        .timeline-panel {
+            background-color: var(--bg-white);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 32px;
+            position: relative;
+        }
+
+        .timeline-panel h3 {
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+
+        .timeline-panel p {
+            color: var(--text-secondary);
+            font-size: 15px;
+        }
+
+        /* INDUSTRIES */
+        .industry-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 20px;
+        }
+
+        .industry-card {
+            background: var(--bg-white);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            padding: 24px;
+            text-align: center;
+            transition: var(--transition-smooth);
+            font-weight: 500;
+        }
+
+        .industry-card:hover {
+            border-color: var(--secondary);
+            color: var(--secondary);
+            transform: translateY(-3px);
+        }
+
+        /* TESTIMONIALS & CASE STUDIES */
+        .case-study-box {
+            background-color: var(--bg-white);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 48px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.02);
+        }
+
+        .case-meta h4 {
+            color: var(--secondary);
+            font-size: 14px;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+
+        .case-meta h3 {
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .case-metric-pill {
+            display: inline-block;
+            background-color: #F0FDF4;
+            color: var(--success);
+            padding: 8px 16px;
+            border-radius: 4px;
+            font-weight: 700;
+            margin-bottom: 24px;
+        }
+
+        .testimonial-quote {
+            font-size: 16px;
+            font-style: italic;
+            color: var(--text-primary);
+            margin-bottom: 24px;
+            line-height: 1.7;
+            position: relative;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .author-avatar {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background-color: var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        /* TRUST CERTIFICATIONS */
+        .trust-flex {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .trust-badge-item {
+            text-align: center;
+            max-width: 200px;
+        }
+
+        .trust-badge-item .badge-icon {
+            font-size: 32px;
+            margin-bottom: 12px;
+            color: var(--primary);
+        }
+
+        .trust-badge-item p {
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        /* RESOURCES SECTION */
+        .resources-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+        }
+
+        .resource-card {
+            background: var(--bg-white);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            overflow: hidden;
+            transition: var(--transition-smooth);
+        }
+
+        .resource-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--secondary);
+        }
+
+        .resource-content {
+            padding: 32px;
+        }
+
+        .resource-type {
+            font-size: 12px;
+            text-transform: uppercase;
+            font-weight: 700;
+            color: var(--secondary);
+            margin-bottom: 8px;
+        }
+
+        .resource-card h3 {
+            font-size: 18px;
+            margin-bottom: 12px;
+        }
+
+        .resource-card p {
+            color: var(--text-secondary);
+            font-size: 14px;
+            margin-bottom: 24px;
+        }
+
+        .resource-link {
+            font-weight: 700;
+            font-size: 14px;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .resource-link:hover {
+            color: var(--secondary);
+        }
+
+        /* FAQ ACCORDION */
+        .faq-max {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background-color: var(--bg-white);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            margin-bottom: 16px;
+            overflow: hidden;
+        }
+
+        .faq-trigger {
+            width: 100%;
+            padding: 24px;
+            text-align: left;
+            background: none;
+            border: none;
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--primary);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        .faq-panel {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+            padding: 0 24px;
+            color: var(--text-secondary);
+            font-size: 15px;
+        }
+
+        .faq-item.active .faq-panel {
+            padding-bottom: 24px;
+        }
+
+        .faq-icon {
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+
+        /* B2B CONTACT FORM & OFFICE INFO */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 60px;
+        }
+
+        .contact-form-container {
+            background-color: var(--bg-white);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 48px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.01);
+        }
+
+        .form-grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+            margin-bottom: 24px;
+        }
+
+        .form-group {
+            margin-bottom: 24px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: var(--text-primary);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            font-size: 15px;
+            color: var(--text-primary);
+            outline: none;
+            transition: var(--transition-smooth);
+        }
+
+        .form-control:focus {
+            border-color: var(--secondary);
+            box-shadow: 0 0 0 3px rgba(0, 139, 139, 0.1);
+        }
+
+        .form-checkbox-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 32px;
+        }
+
+        .checkbox-label {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+        }
+
+        .checkbox-label input {
+            width: 18px;
+            height: 18px;
+            accent-color: var(--secondary);
+        }
+
+        .office-info-pane {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        .office-block h4 {
+            font-size: 18px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .office-block p {
+            color: var(--text-secondary);
+            font-size: 15px;
+        }
+
+        /* ENTERPRISE FOOTER */
+        .footer {
+            background-color: var(--primary);
+            color: rgba(255, 255, 255, 0.7);
+            padding: 80px 0 40px 0;
+            border-top: 4px solid var(--secondary);
+            font-size: 14px;
+        }
+
+        .footer h4 {
+            color: var(--bg-white);
+            font-size: 16px;
+            margin-bottom: 24px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr repeat(4, 1fr);
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+
+        .footer-brand p {
+            margin-top: 16px;
+            line-height: 1.6;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a:hover {
+            color: var(--secondary);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 32px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .footer-socials {
+            display: flex;
+            gap: 20px;
+        }
+
+        .footer-socials a:hover {
+            color: var(--secondary);
+        }
+
+        /* RESPONSIVE DESIGN BREAKPOINTS */
+        @media (max-width: 1200px) {
+            .benefits-grid, .resources-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .roi-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 20px;
+            }
+            .industry-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 992px) {
+            .hero-grid, .services-grid, .case-study-box, .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            .timeline::before {
+                left: 20px;
+            }
+            .timeline-item {
+                width: 100%;
+                padding-left: 50px;
+                padding-right: 0;
+            }
+            .timeline-item:nth-child(even) {
+                left: 0;
+                padding-left: 50px;
+            }
+            .timeline-badge {
+                left: 0 !important;
+            }
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .section-padding {
+                padding: 80px 0;
+            }
+            .hero-content h1 {
+                font-size: 38px;
+            }
+            .benefits-grid, .roi-grid, .industry-grid, .resources-grid {
+                grid-template-columns: 1fr;
+            }
+            .form-grid-2 {
+                grid-template-columns: 1fr;
+            }
+            .nav-links {
+                display: none; /* In production, replace with mobile drawer */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- STICKY HEADER -->
+    <header class="header">
+        <div class="container">
+            <a href="#" class="logo" aria-label="MINDFUL WORKPLACE Home">
+                <svg width="28" height="28" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.53c-.26-.81-1-1.4-1.9-1.4h-1v-3c0-.55-.45-1-1-1h-6v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                MINDFUL WORKPLACE
+            </a>
+            <nav role="navigation">
+                <ul class="nav-links">
+                    <li><a href="#solutions">Solutions</a></li>
+                    <li><a href="#benefits">Benefits</a></li>
+                    <li><a href="#roi">ROI Metrics</a></li>
+                    <li><a href="#timeline">Process</a></li>
+                    <li><a href="#resources">Resources</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="#contact" class="btn btn-primary" style="padding: 10px 20px; font-size: 14px;">Request Corporate Quote</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <span class="badge">Enterprise Corporate Wellness</span>
+                    <h1>Build a Healthier Workplace. Optimize Performance.</h1>
+                    <p>Reduce workplace stress, minimize attrition, and drive measurable productivity gains through custom, evidence-based executive mindfulness and corporate health strategies tailored for Indian enterprises.</p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary">Request Corporate Quote</a>
+                        <a href="#resources" class="btn btn-secondary">Download Corporate Brochure</a>
+                    </div>
+                    <div class="hero-stats-strip">
+                        <div class="hero-stat-item">
+                            <h3>100k+</h3>
+                            <p>Professionals Trained</p>
+                        </div>
+                        <div class="hero-stat-item">
+                            <h3>250+</h3>
+                            <p>Corporate Clients</p>
+                        </div>
+                        <div class="hero-stat-item">
+                            <h3>10+</h3>
+                            <p>Tier-1 Cities Across India</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-graphic" aria-hidden="true">
+                    <div class="mock-ui-header">
+                        <div class="mock-ui-dots">
+                            <div class="mock-ui-dot"></div>
+                            <div class="mock-ui-dot"></div>
+                            <div class="mock-ui-dot"></div>
+                        </div>
+                        <span style="font-size: 12px; font-weight:700; color:var(--text-secondary);">WELLNESS ROI ANALYTICS</span>
+                    </div>
+                    <p style="font-size: 14px; font-weight:700;">Employee Engagement Index Post-Program</p>
+                    <div class="mock-chart-bar">
+                        <div class="mock-bar" style="height: 40px;" data-label="Baseline"></div>
+                        <div class="mock-bar" style="height: 75px;" data-label="Month 3"></div>
+                        <div class="mock-bar active" style="height: 130px;" data-label="Month 6"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CLIENT STRIP -->
+    <section class="client-strip">
+        <div class="container">
+            <div class="logo-scroller">
+                <span class="logo-item">TATA ENTERPRISES</span>
+                <span class="logo-item">INFOSYS ARCHITECTURE</span>
+                <span class="logo-item">HDFC BANK</span>
+                <span class="logo-item">RELIANCE IND</span>
+                <span class="logo-item">COGNIZANT</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CORPORATE BENEFITS -->
+    <section id="benefits" class="section-padding">
+        <div class="container">
+            <div class="text-center">
+                <span class="badge">Business Outcomes</span>
+                <h2 class="section-title">Measurable Strategic Benefits</h2>
+                <p class="section-subtitle">We design corporate wellness frameworks that go beyond vanity metrics to address true organizational health and operational efficiency.</p>
+            </div>
+            <div class="benefits-grid">
+                <!-- Benefit Card 1 -->
+                <div class="benefit-card">
+                    <div class="card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                    </div>
+                    <h3>Increase Productivity</h3>
+                    <p>Enhance high-level cognitive function, speed up daily decision-making execution, and sustain optimal clarity during peak delivery cycles.</p>
+                    <div class="benefit-stat">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                        22% Average Productivity Gain
+                    </div>
+                </div>
+                <!-- Benefit Card 2 -->
+                <div class="benefit-card">
+                    <div class="card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <h3>Reduce Burnout</h3>
+                    <p>Mitigate workplace exhaustion risks, lower overall chronic enterprise fatigue, and prevent operational bottlenecks due to exhaustion.</p>
+                    <div class="benefit-stat">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 18 13.5 8.5 8.5 13.5 1 6"/><polyline points="17 18 23 18 23 12"/></svg>
+                        35% Burnout Reduction Risk
+                    </div>
+                </div>
+                <!-- Benefit Card 3 -->
+                <div class="benefit-card">
+                    <div class="card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
+                    <h3>Lower Absenteeism</h3>
+                    <p>Systematically target stress-related health metrics to measurably lower emergency sick leave spikes across business units.</p>
+                    <div class="benefit-stat">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 18 13.5 8.5 8.5 13.5 1 6"/><polyline points="17 18 23 18 23 12"/></svg>
+                        18% Reduced Sick Absences
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ROI DASHBOARD SECTION -->
+    <section id="roi" class="roi-dashboard">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: 60px;">
+                <h2 class="section-title">The Data-Driven Return on Investment</h2>
+                <p class="section-subtitle" style="color: #9CA3AF;">Performance analytics based on aggregate data collected from leading corporate consulting client cohorts over 24 months.</p>
+            </div>
+            <div class="roi-grid">
+                <div class="roi-card">
+                    <span class="roi-number" data-target="30">-30%</span>
+                    <span class="roi-label">Stress Reduction</span>
+                </div>
+                <div class="roi-card">
+                    <span class="roi-number" data-target="22">+22%</span>
+                    <span class="roi-label">Productivity</span>
+                </div>
+                <div class="roi-card">
+                    <span class="roi-number" data-target="40">+40%</span>
+                    <span class="roi-label">Engagement</span>
+                </div>
+                <div class="roi-card">
+                    <span class="roi-number" data-target="18">-18%</span>
+                    <span class="roi-label">Absenteeism</span>
+                </div>
+                <div class="roi-card">
+                    <span class="roi-number" data-target="95">95%</span>
+                    <span class="roi-label">Satisfaction</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES PORTFOLIO -->
+    <section id="solutions" class="section-padding bg-light">
+        <div class="container">
+            <div class="text-center">
+                <span class="badge">Program Portfolios</span>
+                <h2 class="section-title">Executive Wellness Frameworks</h2>
+                <p class="section-subtitle">Science-backed training programs deployment adapted entirely to modern corporate infrastructure and remote hybrid setups.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="card-icon" style="flex-shrink:0;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg></div>
+                    <div class="service-content">
+                        <h3>Leadership Mindfulness Coaching</h3>
+                        <p>High-impact resilience training framework engineered exclusively for C-Suite executives, Founders, and Senior People Managers dealing with intensive change management pipelines.</p>
+                        <div class="service-tags">
+                            <span class="service-tag">1-on-1 Sessions</span>
+                            <span class="service-tag">Executive Retainers</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="card-icon" style="flex-shrink:0;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
+                    <div class="service-content">
+                        <h3>Desk Yoga & Ergonomic Solutions</h3>
+                        <p>Targeted physical relief strategies deployed directly inside workflows. Simple, scientifically evaluated structural counter-stretches targeting desk-bound posture issues.</p>
+                        <div class="service-tags">
+                            <span class="service-tag">Hybrid Work Ready</span>
+                            <span class="service-tag">Physical & Virtual</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS (TIMELINE) -->
+    <section id="timeline" class="section-padding">
+        <div class="container">
+            <div class="text-center">
+                <span class="badge">Onboarding Architecture</span>
+                <h2 class="section-title">Enterprise Deployment Process</h2>
+                <p class="section-subtitle">A seamless structured execution pipeline ensuring flawless integration into corporate schedules.</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-badge">1</div>
+                    <div class="timeline-panel">
+                        <h3>Discovery & Culture Audit</h3>
+                        <p>We analyze historical workforce health metrics, stress patterns, scheduling limits, and precise operational demands via targeted assessment frameworks.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-badge">2</div>
+                    <div class="timeline-panel">
+                        <h3>Custom Strategy Architecture</h3>
+                        <p>Our consultants deliver a fully optimized program curriculum aligned with your human resources objectives and corporate calendar logistics.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-badge">3</div>
+                    <div class="timeline-panel">
+                        <h3>Implementation & Analytics Reporting</h3>
+                        <p>Sessions are conducted by elite master trainers with detailed aggregate quarterly reports tracking progress metrics against established key milestones.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INDUSTRIES WE SERVE -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="text-center">
+                <span class="badge">Sector Specialization</span>
+                <h2 class="section-title">Industries We Serve</h2>
+                <p class="section-subtitle">We build specific strategic wellness architectures matching unique industry stress realities.</p>
+            </div>
+            <div class="industry-grid">
+                <div class="industry-card">IT & Software Services</div>
+                <div class="industry-card">Banking & Capital Markets</div>
+                <div class="industry-card">Healthcare Enterprises</div>
+                <div class="industry-card">E-commerce & Startups</div>
+                <div class="industry-card">Global Captive Centers (GCC)</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REALISTIC CASE STUDY / TESTIMONIALS -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="text-center">
+                <span class="badge">Proven Case Studies</span>
+                <h2 class="section-title">Client Success Outcomes</h2>
+                <p class="section-subtitle">Real metrics achieved by enterprise partners navigating intensive multi-market operating environments.</p>
+            </div>
+            <div class="case-study-box">
+                <div class="case-meta">
+                    <h4>Leading Tech Hub Organization</h4>
+                    <h3>Re-engineering Engineering Team Engagement</h3>
+                    <div class="case-metric-pill">40% Decrease in Tech Lead Churn</div>
+                    <p style="color: var(--text-secondary); font-size:15px;">Facing high workload cycles and acute burnout rates, this tech enterprise implemented our hybrid workplace wellness program structure across engineering verticals over a nine-month delivery period.</p>
+                </div>
+                <div>
+                    <p class="testimonial-quote">"MINDFUL WORKPLACE delivered an elite, metric-backed consulting engagement. Our managers reported clearer priority execution and decreased communication blockages under stress conditions."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RK</div>
+                        <div>
+                            <strong style="display:block; font-size:15px; color:var(--primary);">Rajesh K. Kulkarni</strong>
+                            <span style="font-size:13px; color:var(--text-secondary);">VP Human Resources, Apex Technologies India</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRUST SECTION -->
+    <section class="section-padding bg-light" style="border-top:1px solid var(--border)">
+        <div class="container">
+            <div class="trust-flex">
+                <div class="trust-badge-item">
+                    <div class="badge-icon">✓</div>
+                    <p>ISO 9001:2015 Quality Management Certified Framework</p>
+                </div>
+                <div class="trust-badge-item">
+                    <div class="badge-icon">★</div>
+                    <p>Evidence-Based Executive Methods Only</p>
+                </div>
+                <div class="trust-badge-item">
+                    <div class="badge-icon">🛡</div>
+                    <p>Enterprise Grade Enterprise Data Privacy Compliance</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESOURCES / WHITEPAPERS -->
+    <section id="resources" class="section-padding">
+        <div class="container">
+            <div class="text-center">
+                <span class="badge">Enterprise Resource Library</span>
+                <h2 class="section-title">Executive Insight Guides</h2>
+                <p class="section-subtitle">Data-rich whitepapers and frameworks detailing the operational metrics behind institutional resilience.</p>
+            </div>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div class="resource-content">
+                        <span class="resource-type">Whitepaper Report</span>
+                        <h3>Indian Corporate Stress Trends Index</h3>
+                        <p>An exhaustive analysis surveying over 15,000 corporate professionals across metropolitan operational zones.</p>
+                        <a href="#contact" class="resource-link">Download PDF <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+                    </div>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-content">
+                        <span class="resource-type">HR Checklist</span>
+                        <h3>Q3 Employee Attrition Diagnostic</h3>
+                        <p>Practical human resource auditing templates built to detect stress-induced turnover risk metrics early.</p>
+                        <a href="#contact" class="resource-link">Download Checklist <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQS ACCORDION -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="text-center">
+                <span class="badge">Deployment Clarifications</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Answers to procurement, delivery formats, and compliance governance frameworks.</p>
+            </div>
+            <div class="faq-max">
+                <div class="faq-item">
+                    <button class="faq-trigger" aria-expanded="false">
+                        How do you calculate corporate wellness ROI?
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-panel">
+                        <p>We baseline medical leaves, unplanned emergency absences, and employee retention scores prior to deployment, tracking variance against control groups during quarterly checkins.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-trigger" aria-expanded="false">
+                        Are sessions deployable across hybrid shift schedules?
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-panel">
+                        <p>Yes, we build synchronous virtual delivery layers and on-premise physical cohorts matching multi-timezone rotation patterns seamlessly.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- B2B STRATEGIC CONTACT SECTION -->
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-form-container">
+                    <h2 style="font-size: 28px; margin-bottom: 12px;">Initiate an Enterprise Briefing</h2>
+                    <p style="color: var(--text-secondary); margin-bottom: 32px;">Connect with an executive corporate strategist to build out custom strategy options for your workplace.</p>
+                    
+                    <form id="corporateInquiryForm" onsubmit="handleFormSubmit(event)">
+                        <div class="form-grid-2">
+                            <div class="form-group">
+                                <label for="compName">Company Name</label>
+                                <input type="text" id="compName" class="form-control" required placeholder="e.g., Apex Tech Private Limited">
+                            </div>
+                            <div class="form-group">
+                                <label for="contactPers">Contact Person</label>
+                                <input type="text" id="contactPers" class="form-control" required placeholder="e.g., Nitin Sharma">
+                            </div>
+                        </div>
+                        <div class="form-grid-2">
+                            <div class="form-group">
+                                <label for="bizEmail">Business Email</label>
+                                <input type="email" id="bizEmail" class="form-control" required placeholder="name@company.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="compSize">Company Size</label>
+                                <select id="compSize" class="form-control">
+                                    <option>50 - 100 Employees</option>
+                                    <option>101 - 500 Employees</option>
+                                    <option>501 - 1000 Employees</option>
+                                    <option>1000+ Employees</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="citySelector">Primary Target Location</label>
+                            <select id="citySelector" class="form-control">
+                                <option>Mumbai</option>
+                                <option>Bengaluru</option>
+                                <option>Pune</option>
+                                <option>Delhi NCR</option>
+                                <option>Hyderabad</option>
+                                <option>Chennai</option>
+                            </select>
+                        </div>
+                        <div class="form-checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" checked>
+                                Request Mutual Non-Disclosure Agreement (NDA) before consultation call.
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox">
+                                Schedule a live virtual presentation deck session for our leadership board.
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Request Custom Enterprise Proposal</button>
+                    </form>
+                </div>
+                
+                <div class="office-info-pane">
+                    <div class="office-block">
+                        <h4>Corporate Headquarters</h4>
+                        <p>Level 8, Vibgyor Towers, G Block<br>Bandra Kurla Complex, BKC, Mumbai - 400051<br>Maharashtra, India</p>
+                    </div>
+                    <div class="office-block">
+                        <h4>Regional Presence</h4>
+                        <p>Bengaluru (Indiranagar) | Pune (Kalyani Nagar) | Delhi NCR (Gurugram Sector 45)</p>
+                    </div>
+                    <div class="office-block">
+                        <h4>Direct Logistics Contacts</h4>
+                        <p style="margin-bottom: 6px;"><strong>Inquiries:</strong> corporate@mindfulworkplace.in</p>
+                        <p><strong>Phone Support:</strong> +91-22-5557-8930 (9:00 AM - 6:00 PM IST)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ENTERPRISE FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <strong style="color:var(--bg-white); font-size:18px;">MINDFUL WORKPLACE</strong>
+                    <p>Providing premium enterprise consulting and evidence-backed high-performance mindfulness infrastructure across Indian markets.</p>
+                </div>
+                <div>
+                    <h4>Solutions</h4>
+                    <ul class="footer-links">
+                        <li><a href="#solutions">Executive Resilience</a></li>
+                        <li><a href="#solutions">Desk Ergonomics</a></li>
+                        <li><a href="#solutions">Stress Audits</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="#resources">Whitepapers</a></li>
+                        <li><a href="#resources">HR Checklists</a></li>
+                        <li><a href="#">Compliance Guidelines</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Governance</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Engagement</a></li>
+                        <li><a href="#">SLA Terms</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 MINDFUL WORKPLACE Consulting Private Limited. All corporate rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="https://linkedin.com" aria-label="LinkedIn Profile">LinkedIn</a>
+                    <a href="https://youtube.com" aria-label="YouTube Channel">YouTube</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE SCRIPTS -->
+    <script>
+        // FAQ Accordion Logics
+        const faqTriggers = document.querySelectorAll('.faq-trigger');
+        faqTriggers.forEach(trigger => {
+            trigger.addEventListener('click', () => {
+                const item = trigger.parentElement;
+                const panel = trigger.nextElementSibling;
+                const isActive = item.classList.contains('active');
+                
+                // Reset other items
+                document.querySelectorAll('.faq-item').forEach(i => {
+                    i.classList.remove('active');
+                    i.querySelector('.faq-panel').style.maxHeight = null;
+                    i.querySelector('.faq-trigger').setAttribute('aria-expanded', 'false');
+                });
+
+                if (!isActive) {
+                    item.classList.add('active');
+                    panel.style.maxHeight = panel.scrollHeight + "px";
+                    trigger.setAttribute('aria-expanded', 'true');
+                }
+            });
+        });
+
+        // Form Submission Interception Simulation
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            alert("Thank you. An executive corporate wellness architect will reach out to schedule your framework presentation within 12 business hours.");
+            document.getElementById('corporateInquiryForm').reset();
+        }
+
+        // Simple Smooth Counter Animation Intersection Implementation
+        const roiNumbers = document.querySelectorAll('.roi-number');
+        const observerOptions = { threshold: 0.5 };
+        
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    const target = entry.target;
+                    const value = parseInt(target.getAttribute('data-target'), 10);
+                    let start = 0;
+                    const duration = 1500;
+                    const stepTime = Math.abs(Math.floor(duration / value));
+                    
+                    const timer = setInterval(() => {
+                        start += 1;
+                        if(target.textContent.startsWith('-')) {
+                            target.textContent = `-${start}%`;
+                        } else if(target.textContent.startsWith('+')) {
+                            target.textContent = `+${start}%`;
+                        } else {
+                            target.textContent = `${start}%`;
+                        }
+                        
+                        if (start >= value) {
+                            clearInterval(timer);
+                        }
+                    }, stepTime);
+                    
+                    observer.unobserve(target);
+                }
+            });
+        }, observerOptions);
+
+        roiNumbers.forEach(num => observer.observe(num));
+    </script>
+</body>
+</html>
